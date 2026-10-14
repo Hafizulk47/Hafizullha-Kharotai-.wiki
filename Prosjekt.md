@@ -1,6 +1,5 @@
 # LEGO-prosjekt – Teambasert samhandling
 I løpet av mitt første semester har jeg arbeidet med ulike prosjekter og oppgaver som har gitt meg praktisk erfaring.
-LEGO-prosjekt – Teambasert samhandling
 Gjennom LEGO-prosjektet har jeg fått erfaring med samarbeid, programmering og problemløsning. Prosjektet har lært meg hvor viktig det er med god kommunikasjon, tydelig ansvarsfordeling og samarbeid for å nå et felles mål.
 # Prosessdokumentasjon: 
 I LEGO-prosjektet startet vi med å planlegge hvordan roboten skulle bygges og programmeres. Vi fordelte arbeidsoppgavene mellom gruppemedlemmene og samarbeidet om å utvikle løsningen. Underveis møtte vi utfordringer med programmeringen og robotens bevegelser. Gjennom testing, diskusjon og samarbeid forsøkte vi å forbedre robotens funksjoner.
