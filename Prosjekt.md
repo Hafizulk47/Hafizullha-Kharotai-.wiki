@@ -16,8 +16,8 @@ Gjennom arbeidet fikk jeg erfaring med hvordan ulike oppgaver i et prosjekt heng
 
 # Programmering 1 – Java
 I Programmering 1 arbeider jeg med en mappeoppgave der målet er å utvikle et program ved hjelp av Java. Gjennom dette arbeidet lærer jeg å strukturere kode, bruke programmeringsprinsipper og utvikle løsninger på praktiske problemstillinger. Jeg får også erfaring med å dokumentere arbeidet gjennom en faglig rapport.
-# Refleksjon over læringsutbytte:
-«Gjennom arbeidet med Java har jeg fått bedre forståelse for hvordan et program kan bygges opp ved hjelp av klasser og metoder. Jeg har også erfart hvor viktig det er å teste koden for å oppdage feil. Denne kunnskapen vil være nyttig når jeg senere skal utvikle større programmer.»
+# Refleksjon over læringsutbytte – Programmering 1.
+Gjennom arbeidet med Java har jeg fått bedre forståelse for hvordan et program kan bygges opp ved hjelp av klasser og metoder. Jeg har også erfart hvor viktig det er å teste koden for å oppdage feil. Denne kunnskapen vil være nyttig når jeg senere skal utvikle større programmer.
 
 # Datastrukturer og dataforståelse
 Gjennom innleveringsoppgaver har jeg fått bedre forståelse for hvordan data kan organiseres og struktureres. Dette har gitt meg et grunnlag for videre læring innen programmering og systemutvikling.
