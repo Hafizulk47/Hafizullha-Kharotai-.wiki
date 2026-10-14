@@ -1,4 +1,4 @@
-# Prosjekter og læringsutbytte
+# LEGO-prosjekt – Teambasert samhandling
 I løpet av mitt første semester har jeg arbeidet med ulike prosjekter og oppgaver som har gitt meg praktisk erfaring.
 LEGO-prosjekt – Teambasert samhandling
 Gjennom LEGO-prosjektet har jeg fått erfaring med samarbeid, programmering og problemløsning. Prosjektet har lært meg hvor viktig det er med god kommunikasjon, tydelig ansvarsfordeling og samarbeid for å nå et felles mål.
